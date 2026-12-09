@@ -102,8 +102,8 @@ interface SChapter {
     /**
      * Access state of the chapter.
      *
-     * Indicates whether the chapter is currently accessible: open, unlocked by the user, locked, or scheduled to unlock
-     * on its own. A locked chapter may need payment, waiting, authentication, or another action before it can be read.
+     * Indicates whether the chapter is currently accessible: open, unlocked by the user, locked, readable after logging
+     * in, or scheduled to unlock on its own. A locked chapter may need payment or another action before it can be read.
      *
      * Defaults to [ContentAccess.Open].
      *
@@ -175,6 +175,9 @@ interface SChapter {
 
         /** Needs unlocking before it can be read. */
         data object Locked : ContentAccess
+
+        /** Readable once the user logs in. */
+        data object LoginRequired : ContentAccess
 
         /** Locked, and unlocks on its own at [unlockAt]. */
         data class Scheduled(val unlockAt: Instant) : ContentAccess

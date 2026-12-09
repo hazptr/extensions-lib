@@ -369,6 +369,13 @@ public final class eu/kanade/tachiyomi/source/model/SChapter$ContentAccess$Locke
 	public fun toString ()Ljava/lang/String;
 }
 
+public final class eu/kanade/tachiyomi/source/model/SChapter$ContentAccess$LoginRequired : eu/kanade/tachiyomi/source/model/SChapter$ContentAccess {
+	public static final field INSTANCE Leu/kanade/tachiyomi/source/model/SChapter$ContentAccess$LoginRequired;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
 public final class eu/kanade/tachiyomi/source/model/SChapter$ContentAccess$Open : eu/kanade/tachiyomi/source/model/SChapter$ContentAccess {
 	public static final field INSTANCE Leu/kanade/tachiyomi/source/model/SChapter$ContentAccess$Open;
 	public fun equals (Ljava/lang/Object;)Z

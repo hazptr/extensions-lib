@@ -45,7 +45,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `SChapter.scanlators`; Chapter scanlators in list format.
 - `SChapter.note`; Optional note associated with the chapter (e.g., lock status or a short description).
 - `SChapter.language`; Language of the chapter content, represented as an IETF BCP 47 language tag.
-- `SChapter.contentAccess`; Access state of the chapter (e.g., open, unlocked, locked or scheduled).
+- `SChapter.contentAccess`; Access state of the chapter (e.g., open, unlocked, locked, login required or scheduled).
 - `SMangaUpdate` constructors taking suspend lambdas; Lets sources defer fetching the details or the chapters, so the app doesn't wait for both when they come from separate endpoints.
 
 ### Deprecated
